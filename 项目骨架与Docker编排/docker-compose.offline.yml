@@ -1,0 +1,46 @@
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: smart_logistics
+    ports: ["3308:3306"]
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-proot"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  ai-service:
+    image: smart-logistics-platform-ai-service:latest
+    environment:
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://api.deepseek.com/v1}
+      LLM_MODEL: ${LLM_MODEL:-deepseek-chat}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+    ports: ["8000:8000"]
+
+  backend:
+    image: smart-logistics-platform-backend:latest
+    environment:
+      AI_SERVICE_URL: http://ai-service:8000
+      JWT_SECRET: ${JWT_SECRET:-SmartLogisticsPlatformJwtSecretKey2026ForHS256Auth!}
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/smart_logistics?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: root
+    ports: ["8080:8080"]
+    depends_on:
+      mysql:
+        condition: service_healthy
+      ai-service:
+        condition: service_started
+
+  frontend:
+    image: smart-logistics-platform-frontend:latest
+    ports: ["5174:80"]
+    depends_on: [backend]
+
+volumes:
+  mysql_data:
