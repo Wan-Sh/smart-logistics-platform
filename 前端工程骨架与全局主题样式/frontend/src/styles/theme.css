@@ -1,0 +1,1307 @@
+/* ==========================================================================
+   智能物流运输平台 (Smart Logistics Platform) — Enterprise Design System
+   Aesthetic: Refined Deep-Petrol Dispatch Shell + Calm Cloud Canvas +
+              Industrial Teal Primary + Tactile 3-State Physical Controls
+   ========================================================================== */
+
+:root {
+  /* ---- Core Surface Tokens ---- */
+  --bg-canvas: #f3f5f8;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #f8fafc;
+  --bg-surface-subtle: #edf2f7;
+  --bg-header: rgba(255, 255, 255, 0.92);
+
+  /* ---- Deep Slate / Petrol Sidebar Tokens ---- */
+  --bg-sidebar: #0f1b24;
+  --bg-sidebar-elevated: #172836;
+  --bg-sidebar-hover: #14232f;
+  --bg-sidebar-active: #093534;
+  --border-sidebar: rgba(148, 179, 200, 0.16);
+  --text-sidebar: #dbe7f0;
+  --text-sidebar-muted: #8ea3b3;
+  --text-sidebar-strong: #f8fafc;
+
+  /* ---- Text Tokens ---- */
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --text-placeholder: #94a3b8;
+  --text-inverse: #ffffff;
+
+  /* ---- Border Tokens ---- */
+  --border-subtle: #e2e8f0;
+  --border-default: #cbd5e1;
+  --border-strong: #94a3b8;
+
+  /* ---- Brand & Semantic Accent Tokens ---- */
+  --accent-primary: #0f766e;
+  --accent-primary-bright: #14b8a6;
+  --accent-primary-hover: #0d665f;
+  --accent-primary-active: #094f4a;
+  --accent-primary-soft: #e6f4f1;
+  --accent-primary-border: #99d5cc;
+
+  --accent-emerald: #059669;
+  --accent-emerald-hover: #047857;
+  --accent-emerald-active: #065f46;
+  --accent-emerald-soft: #ecfdf5;
+  --accent-emerald-border: #a7f3d0;
+
+  --accent-amber: #d97706;
+  --accent-amber-hover: #b45309;
+  --accent-amber-active: #92400e;
+  --accent-amber-soft: #fffbeb;
+  --accent-amber-border: #fde68a;
+
+  --accent-coral: #dc2626;
+  --accent-coral-hover: #b91c1c;
+  --accent-coral-active: #991b1b;
+  --accent-coral-soft: #fef2f2;
+  --accent-coral-border: #fecaca;
+
+  --accent-indigo: #4f46e5;
+  --accent-indigo-soft: #eef2ff;
+  --accent-indigo-border: #c7d2fe;
+
+  --accent-blue: #2563eb;
+  --accent-blue-soft: #eff6ff;
+  --accent-blue-border: #bfdbfe;
+
+  /* ---- Tactile 3-State Physical Surface Tokens ---- */
+  /* 1. Default: Raised bright surface (凸出亮色) */
+  --tactile-light-bg: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+  --tactile-light-border: #cbd5e1;
+  --tactile-light-shadow: 0 2px 4px rgba(15, 23, 42, 0.08), 0 1px 0 rgba(15, 23, 42, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  /* 2. Hover: Noticeably slightly darker (稍暗) */
+  --tactile-light-hover-bg: linear-gradient(180deg, #edf2f7 0%, #dfe7f0 100%);
+  --tactile-light-hover-border: #b6c4d4;
+  --tactile-light-hover-shadow: 0 1px 2px rgba(15, 23, 42, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  /* 3. Active / Selected: Recessed darker surface (凹的暗色) */
+  --tactile-light-active-bg: linear-gradient(180deg, #cfd9e5 0%, #dee6ef 100%);
+  --tactile-light-active-border: #94a3b8;
+  --tactile-light-active-shadow: inset 0 2px 5px rgba(15, 23, 42, 0.24), inset 0 1px 2px rgba(15, 23, 42, 0.16);
+
+  /* Primary Teal Tactile 3-State */
+  --tactile-primary-bg: linear-gradient(180deg, #139186 0%, #0f766e 100%);
+  --tactile-primary-border: #0c625b;
+  --tactile-primary-shadow: 0 2px 5px rgba(15, 118, 110, 0.30), 0 1px 0 rgba(9, 79, 74, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  --tactile-primary-hover-bg: linear-gradient(180deg, #0f7a71 0%, #0c625b 100%);
+  --tactile-primary-hover-shadow: 0 1px 3px rgba(15, 118, 110, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  --tactile-primary-active-bg: linear-gradient(180deg, #073f3b 0%, #0b5852 100%);
+  --tactile-primary-active-border: #063532;
+  --tactile-primary-active-shadow: inset 0 2px 6px rgba(3, 22, 20, 0.52), inset 0 1px 2px rgba(3, 22, 20, 0.38);
+
+  /* ---- Elevation & Radii ---- */
+  --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.05), 0 4px 14px rgba(15, 23, 42, 0.03);
+  --shadow-card-hover: 0 4px 12px rgba(15, 23, 42, 0.08), 0 1px 3px rgba(15, 23, 42, 0.05);
+  --shadow-popover: 0 12px 32px rgba(15, 23, 42, 0.14), 0 2px 6px rgba(15, 23, 42, 0.06);
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-pill: 999px;
+
+  /* ---- Layout Dimensions ---- */
+  --sidebar-width: 244px;
+  --sidebar-collapsed-width: 72px;
+  --topbar-height: 60px;
+
+  /* ---- Typography ---- */
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --transition-tactile: 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* ---- Unified ECharts Palette Tokens ---- */
+  --chart-1: #0f766e;
+  --chart-2: #2563eb;
+  --chart-3: #d97706;
+  --chart-4: #059669;
+  --chart-5: #6366f1;
+  --chart-6: #e11d48;
+  --chart-grid: #e2e8f0;
+  --chart-axis: #cbd5e1;
+  --chart-label: #475569;
+  --chart-tooltip-bg: #0f1b24;
+
+  /* ---- Element Plus Global Token Alignment ---- */
+  --el-color-primary: #0f766e;
+  --el-color-primary-light-3: #2a938a;
+  --el-color-primary-light-5: #5fb4ac;
+  --el-color-primary-light-7: #96d1cb;
+  --el-color-primary-light-8: #b5e0dc;
+  --el-color-primary-light-9: #e6f4f1;
+  --el-color-primary-dark-2: #0a5852;
+
+  --el-color-success: #059669;
+  --el-color-success-light-9: #ecfdf5;
+  --el-color-warning: #d97706;
+  --el-color-warning-light-9: #fffbeb;
+  --el-color-danger: #dc2626;
+  --el-color-danger-light-9: #fef2f2;
+  --el-color-info: #475569;
+  --el-color-info-light-9: #f1f5f9;
+
+  --el-bg-color: #ffffff;
+  --el-bg-color-page: #f3f5f8;
+  --el-text-color-primary: #0f172a;
+  --el-text-color-regular: #334155;
+  --el-text-color-secondary: #64748b;
+  --el-text-color-placeholder: #94a3b8;
+  --el-border-color: #cbd5e1;
+  --el-border-color-light: #e2e8f0;
+  --el-border-color-lighter: #edf2f7;
+  --el-border-radius-base: 8px;
+  --el-border-radius-small: 6px;
+  --el-font-family: var(--font-sans);
+}
+
+/* ==========================================================================
+   Base & Browser Surface Polish
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  caret-color: var(--accent-primary);
+}
+
+::selection {
+  background-color: rgba(15, 118, 110, 0.18);
+  color: #094f4a;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+a {
+  color: var(--accent-primary);
+  text-underline-offset: 3px;
+}
+
+/* Custom Slim Scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.30);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(71, 85, 105, 0.50);
+}
+
+/* ==========================================================================
+   Typography & Tabular Number Utilities
+   ========================================================================== */
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+.num-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+  letter-spacing: -0.02em;
+}
+
+.page-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+.page-desc {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   Core Surface Containers (.panel-card, .kpi-card, .toolbar-bar)
+   ========================================================================== */
+
+.panel-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 18px 20px;
+}
+
+.panel-card + .panel-card {
+  margin-top: 16px;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.panel-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.panel-subtitle {
+  margin: 2px 0 0;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.toolbar-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px 14px;
+  background: var(--bg-surface-muted);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  margin-bottom: 14px;
+}
+
+/* KPI Grid & Cards */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 16px 18px;
+  box-shadow: var(--shadow-card);
+  transition: background var(--transition-tactile),
+              box-shadow var(--transition-tactile),
+              border-color var(--transition-tactile),
+              transform var(--transition-tactile);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  min-width: 0;
+}
+
+.kpi-card:hover {
+  border-color: var(--border-default);
+  box-shadow: var(--shadow-card-hover);
+}
+
+/* Tactile 3-state clickable KPI cards (raised bright -> hover darker -> active/selected recessed) */
+.kpi-card--clickable,
+.kpi-card--interactive {
+  width: 100%;
+  appearance: none;
+  font-family: var(--font-sans);
+  text-align: left;
+  cursor: pointer;
+  user-select: none;
+  background: linear-gradient(180deg, #ffffff 0%, #f6f9fc 100%);
+  border: 1px solid #d4dde8;
+  box-shadow: 0 2px 5px rgba(15, 23, 42, 0.07), 0 1px 0 rgba(15, 23, 42, 0.04), inset 0 1px 0 rgba(255, 255, 255, 0.96);
+}
+
+.kpi-card--clickable:hover:not(.is-active),
+.kpi-card--interactive:hover:not(.is-active) {
+  background: linear-gradient(180deg, #eef3f8 0%, #e3ebf3 100%);
+  border-color: #b4c3d3;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+.kpi-card--clickable:active,
+.kpi-card--clickable.is-active,
+.kpi-card--interactive:active,
+.kpi-card--interactive.is-active {
+  background: linear-gradient(180deg, #d5eae6 0%, #e3f2ef 100%);
+  border-color: var(--accent-primary);
+  box-shadow: inset 0 2px 6px rgba(9, 79, 74, 0.22), inset 0 1px 2px rgba(9, 79, 74, 0.14);
+  transform: translateY(1px);
+}
+
+.kpi-card--clickable:focus-visible,
+.kpi-card--interactive:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+.kpi-card__top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.kpi-card__label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.kpi-card__icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-primary-soft);
+  color: var(--accent-primary);
+  flex-shrink: 0;
+}
+
+.kpi-card__value {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.kpi-card__meta {
+  width: 100%;
+  font-size: 12px;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.kpi-card__meta--split {
+  justify-content: space-between;
+}
+
+.kpi-jump-hint {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--accent-primary);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: transform var(--transition-tactile);
+}
+
+.kpi-card--clickable:hover .kpi-jump-hint,
+.kpi-card--interactive:hover .kpi-jump-hint {
+  transform: translateX(2px);
+}
+
+.kpi-card--emerald .kpi-card__icon { background: var(--accent-emerald-soft); color: var(--accent-emerald); }
+.kpi-card--amber .kpi-card__icon { background: var(--accent-amber-soft); color: var(--accent-amber); }
+.kpi-card--coral .kpi-card__icon { background: var(--accent-coral-soft); color: var(--accent-coral); }
+.kpi-card--blue .kpi-card__icon { background: var(--accent-blue-soft); color: var(--accent-blue); }
+.kpi-card--indigo .kpi-card__icon { background: var(--accent-indigo-soft); color: var(--accent-indigo); }
+
+/* ==========================================================================
+   Semantic Status Pills (.status-pill)
+   ========================================================================== */
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: nowrap;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface-muted);
+  color: var(--text-secondary);
+}
+
+.status-pill::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+.status-pill--primary {
+  background: var(--accent-primary-soft);
+  border-color: var(--accent-primary-border);
+  color: var(--accent-primary);
+}
+.status-pill--success {
+  background: var(--accent-emerald-soft);
+  border-color: var(--accent-emerald-border);
+  color: var(--accent-emerald);
+}
+.status-pill--warning {
+  background: var(--accent-amber-soft);
+  border-color: var(--accent-amber-border);
+  color: var(--accent-amber-hover);
+}
+.status-pill--danger {
+  background: var(--accent-coral-soft);
+  border-color: var(--accent-coral-border);
+  color: var(--accent-coral);
+}
+.status-pill--info,
+.status-pill--blue {
+  background: var(--accent-blue-soft);
+  border-color: var(--accent-blue-border);
+  color: var(--accent-blue);
+}
+.status-pill--indigo {
+  background: var(--accent-indigo-soft);
+  border-color: var(--accent-indigo-border);
+  color: var(--accent-indigo);
+}
+.status-pill--neutral {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #475569;
+}
+
+/* ==========================================================================
+   TACTILE 3-STATE INTERACTIVE CONTROLS
+   1. Default: Raised bright (凸出亮色)
+   2. Hover: Noticeably slightly darker (稍暗)
+   3. Selected / Active: Visibly recessed & darker (凹的暗色)
+   ========================================================================== */
+
+/* --- Reusable Tactile Button (.tactile-btn) --- */
+.tactile-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 14px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--text-primary);
+  background: var(--tactile-light-bg);
+  border: 1px solid var(--tactile-light-border);
+  box-shadow: var(--tactile-light-shadow);
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  transition: background var(--transition-tactile),
+              border-color var(--transition-tactile),
+              box-shadow var(--transition-tactile),
+              color var(--transition-tactile),
+              transform var(--transition-tactile);
+}
+
+.tactile-btn:hover:not(:disabled):not(.is-disabled) {
+  background: var(--tactile-light-hover-bg);
+  border-color: var(--tactile-light-hover-border);
+  box-shadow: var(--tactile-light-hover-shadow);
+  color: #0f172a;
+}
+
+.tactile-btn:active:not(:disabled):not(.is-disabled),
+.tactile-btn.is-active {
+  background: var(--tactile-light-active-bg);
+  border-color: var(--tactile-light-active-border);
+  box-shadow: var(--tactile-light-active-shadow);
+  transform: translateY(1px);
+  color: #0f172a;
+}
+
+.tactile-btn.is-active.tactile-btn--accent-active {
+  background: var(--tactile-primary-active-bg);
+  border-color: var(--tactile-primary-active-border);
+  box-shadow: var(--tactile-primary-active-shadow);
+  color: #ffffff;
+}
+
+.tactile-btn--primary {
+  color: #ffffff;
+  background: var(--tactile-primary-bg);
+  border-color: var(--tactile-primary-border);
+  box-shadow: var(--tactile-primary-shadow);
+}
+
+.tactile-btn--primary:hover:not(:disabled):not(.is-disabled) {
+  color: #ffffff;
+  background: var(--tactile-primary-hover-bg);
+  border-color: #09524c;
+  box-shadow: var(--tactile-primary-hover-shadow);
+}
+
+.tactile-btn--primary:active:not(:disabled):not(.is-disabled),
+.tactile-btn--primary.is-active {
+  color: #ffffff;
+  background: var(--tactile-primary-active-bg);
+  border-color: var(--tactile-primary-active-border);
+  box-shadow: var(--tactile-primary-active-shadow);
+  transform: translateY(1px);
+}
+
+.tactile-btn--danger {
+  color: #ffffff;
+  background: linear-gradient(180deg, #ef4444 0%, #dc2626 100%);
+  border-color: #b91c1c;
+  box-shadow: 0 2px 5px rgba(220, 38, 38, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.tactile-btn--danger:hover:not(:disabled):not(.is-disabled) {
+  color: #ffffff;
+  background: linear-gradient(180deg, #dc2626 0%, #b91c1c 100%);
+  border-color: #991b1b;
+  box-shadow: 0 1px 3px rgba(185, 28, 28, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.tactile-btn--danger:active:not(:disabled):not(.is-disabled),
+.tactile-btn--danger.is-active {
+  color: #ffffff;
+  background: linear-gradient(180deg, #881414 0%, #991b1b 100%);
+  border-color: #7f1d1d;
+  box-shadow: inset 0 2px 6px rgba(69, 10, 10, 0.52), inset 0 1px 2px rgba(69, 10, 10, 0.36);
+  transform: translateY(1px);
+}
+
+.tactile-btn--sm {
+  height: 31px;
+  padding: 0 11px;
+  font-size: 12.5px;
+  border-radius: 7px;
+}
+
+.tactile-btn--lg {
+  height: 42px;
+  padding: 0 18px;
+  font-size: 14.5px;
+  border-radius: 10px;
+}
+
+.tactile-btn:disabled,
+.tactile-btn.is-disabled {
+  opacity: 0.52;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+/* --- Tactile Filter Pills (.tactile-pill) --- */
+.tactile-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px 13px;
+  border-radius: var(--radius-pill);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--tactile-light-bg);
+  border: 1px solid var(--tactile-light-border);
+  box-shadow: var(--tactile-light-shadow);
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  transition: background var(--transition-tactile),
+              border-color var(--transition-tactile),
+              box-shadow var(--transition-tactile),
+              color var(--transition-tactile),
+              transform var(--transition-tactile);
+}
+
+.tactile-pill:hover {
+  background: var(--tactile-light-hover-bg);
+  border-color: var(--tactile-light-hover-border);
+  box-shadow: var(--tactile-light-hover-shadow);
+  color: var(--text-primary);
+}
+
+.tactile-pill:active,
+.tactile-pill.is-active {
+  background: var(--tactile-primary-active-bg);
+  border-color: var(--tactile-primary-active-border);
+  box-shadow: var(--tactile-primary-active-shadow);
+  color: #ffffff;
+  transform: translateY(1px);
+}
+
+/* --- Tactile Segmented Tabs (.tactile-tab-group / .tactile-tab) --- */
+.tactile-tab-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px;
+  background: #e6ecf3;
+  border: 1px solid #d5dfe9;
+  border-radius: 10px;
+  box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.08);
+  flex-wrap: wrap;
+}
+
+.tactile-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--tactile-light-bg);
+  border: 1px solid #d4dde8;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  cursor: pointer;
+  user-select: none;
+  transition: background var(--transition-tactile),
+              border-color var(--transition-tactile),
+              box-shadow var(--transition-tactile),
+              color var(--transition-tactile),
+              transform var(--transition-tactile);
+}
+
+.tactile-tab:hover:not(.is-active) {
+  background: var(--tactile-light-hover-bg);
+  border-color: #b7c5d4;
+  box-shadow: 0 1px 1px rgba(15, 23, 42, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  color: var(--text-primary);
+}
+
+.tactile-tab:active,
+.tactile-tab.is-active {
+  background: var(--tactile-primary-active-bg);
+  border-color: var(--tactile-primary-active-border);
+  box-shadow: var(--tactile-primary-active-shadow);
+  color: #ffffff;
+  transform: translateY(0.5px);
+}
+
+/* --- Tactile Selectable Card (.tactile-card) --- */
+.tactile-card {
+  background: linear-gradient(180deg, #ffffff 0%, #f6f9fc 100%);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 2px 5px rgba(15, 23, 42, 0.07), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  cursor: pointer;
+  transition: background var(--transition-tactile),
+              border-color var(--transition-tactile),
+              box-shadow var(--transition-tactile),
+              transform var(--transition-tactile);
+}
+
+.tactile-card:hover {
+  background: linear-gradient(180deg, #f1f5f9 0%, #e5ecf4 100%);
+  border-color: #aebfd1;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.09), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.tactile-card:active,
+.tactile-card.is-active {
+  background: linear-gradient(180deg, #d6ebe7 0%, #e3f2ef 100%);
+  border-color: var(--accent-primary);
+  box-shadow: inset 0 2px 5px rgba(9, 79, 74, 0.22), inset 0 1px 2px rgba(9, 79, 74, 0.14);
+  transform: translateY(1px);
+}
+
+/* --- Tactile Sidebar Navigation Item (.tactile-nav-item) --- */
+.tactile-nav-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 13px;
+  border-radius: 10px;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 600;
+  text-align: left;
+  color: var(--text-sidebar);
+  background: linear-gradient(180deg, #1b3040 0%, #152634 100%);
+  border: 1px solid rgba(148, 179, 200, 0.17);
+  box-shadow: 0 2px 5px rgba(3, 10, 16, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.09);
+  cursor: pointer;
+  user-select: none;
+  transition: background var(--transition-tactile),
+              border-color var(--transition-tactile),
+              box-shadow var(--transition-tactile),
+              color var(--transition-tactile),
+              transform var(--transition-tactile);
+}
+
+.tactile-nav-item:hover:not(.is-active) {
+  background: linear-gradient(180deg, #152634 0%, #111f2b 100%);
+  border-color: rgba(148, 179, 200, 0.22);
+  box-shadow: 0 1px 2px rgba(3, 10, 16, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  color: var(--text-sidebar-strong);
+}
+
+.tactile-nav-item:active,
+.tactile-nav-item.is-active {
+  background: linear-gradient(180deg, #072928 0%, #0b3c3a 100%);
+  border-color: rgba(45, 212, 191, 0.45);
+  box-shadow: inset 0 2px 6px rgba(2, 12, 14, 0.68), inset 0 1px 2px rgba(2, 12, 14, 0.48), 0 1px 0 rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+  transform: translateY(1px);
+}
+
+/* ==========================================================================
+   Element Plus Global Component Overrides (Tactile & Enterprise Polish)
+   ========================================================================== */
+
+/* --- Element Plus Buttons: Unmistakable 3-State Tactility --- */
+.el-button:not(.is-link):not(.is-text) {
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  transition: background var(--transition-tactile),
+              border-color var(--transition-tactile),
+              box-shadow var(--transition-tactile),
+              color var(--transition-tactile),
+              transform var(--transition-tactile);
+}
+
+/* Default Button */
+.el-button--default:not(.is-link):not(.is-text):not(.is-plain) {
+  color: var(--text-primary);
+  background: var(--tactile-light-bg);
+  border-color: var(--tactile-light-border);
+  box-shadow: var(--tactile-light-shadow);
+}
+.el-button--default:not(.is-link):not(.is-text):not(.is-plain):hover:not(.is-disabled) {
+  color: #0f172a;
+  background: var(--tactile-light-hover-bg);
+  border-color: var(--tactile-light-hover-border);
+  box-shadow: var(--tactile-light-hover-shadow);
+}
+.el-button--default:not(.is-link):not(.is-text):not(.is-plain):active:not(.is-disabled),
+.el-button--default.is-active:not(.is-link):not(.is-text) {
+  color: #0f172a;
+  background: var(--tactile-light-active-bg);
+  border-color: var(--tactile-light-active-border);
+  box-shadow: var(--tactile-light-active-shadow);
+  transform: translateY(1px);
+}
+
+/* Default Plain Button */
+.el-button--default.is-plain {
+  color: var(--text-secondary);
+  background: var(--tactile-light-bg);
+  border-color: var(--tactile-light-border);
+  box-shadow: var(--tactile-light-shadow);
+}
+.el-button--default.is-plain:hover:not(.is-disabled) {
+  color: var(--text-primary);
+  background: var(--tactile-light-hover-bg);
+  border-color: var(--tactile-light-hover-border);
+  box-shadow: var(--tactile-light-hover-shadow);
+}
+.el-button--default.is-plain:active:not(.is-disabled) {
+  color: var(--text-primary);
+  background: var(--tactile-light-active-bg);
+  border-color: var(--tactile-light-active-border);
+  box-shadow: var(--tactile-light-active-shadow);
+  transform: translateY(1px);
+}
+
+/* Primary Button */
+.el-button--primary:not(.is-plain):not(.is-link):not(.is-text) {
+  color: #ffffff;
+  background: var(--tactile-primary-bg);
+  border-color: var(--tactile-primary-border);
+  box-shadow: var(--tactile-primary-shadow);
+}
+.el-button--primary:not(.is-plain):not(.is-link):not(.is-text):hover:not(.is-disabled) {
+  color: #ffffff;
+  background: var(--tactile-primary-hover-bg);
+  border-color: #0a544e;
+  box-shadow: var(--tactile-primary-hover-shadow);
+}
+.el-button--primary:not(.is-plain):not(.is-link):not(.is-text):active:not(.is-disabled) {
+  color: #ffffff;
+  background: var(--tactile-primary-active-bg);
+  border-color: var(--tactile-primary-active-border);
+  box-shadow: var(--tactile-primary-active-shadow);
+  transform: translateY(1px);
+}
+
+/* Primary Plain Button */
+.el-button--primary.is-plain {
+  color: var(--accent-primary);
+  background: linear-gradient(180deg, #f3fbf9 0%, #e1f3ef 100%);
+  border-color: #93cfc6;
+  box-shadow: 0 2px 4px rgba(15, 118, 110, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+.el-button--primary.is-plain:hover:not(.is-disabled) {
+  color: #0b5d56;
+  background: linear-gradient(180deg, #dff1ed 0%, #cde7e1 100%);
+  border-color: #6bb9ae;
+  box-shadow: 0 1px 2px rgba(15, 118, 110, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+.el-button--primary.is-plain:active:not(.is-disabled) {
+  color: #ffffff;
+  background: var(--tactile-primary-active-bg);
+  border-color: var(--tactile-primary-active-border);
+  box-shadow: var(--tactile-primary-active-shadow);
+  transform: translateY(1px);
+}
+
+/* Success Button */
+.el-button--success:not(.is-plain):not(.is-link):not(.is-text) {
+  color: #ffffff;
+  background: linear-gradient(180deg, #10b981 0%, #059669 100%);
+  border-color: #047857;
+  box-shadow: 0 2px 5px rgba(5, 150, 105, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.26);
+}
+.el-button--success:not(.is-plain):not(.is-link):not(.is-text):hover:not(.is-disabled) {
+  color: #ffffff;
+  background: linear-gradient(180deg, #059669 0%, #047857 100%);
+  border-color: #065f46;
+  box-shadow: 0 1px 3px rgba(5, 150, 105, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+.el-button--success:not(.is-plain):not(.is-link):not(.is-text):active:not(.is-disabled) {
+  color: #ffffff;
+  background: linear-gradient(180deg, #054a37 0%, #065f46 100%);
+  border-color: #064e3b;
+  box-shadow: inset 0 2px 6px rgba(2, 44, 34, 0.50);
+  transform: translateY(1px);
+}
+
+.el-button--success.is-plain {
+  color: var(--accent-emerald-hover);
+  background: linear-gradient(180deg, #f3fdf8 0%, #e0f8ec 100%);
+  border-color: #86dfbc;
+  box-shadow: 0 2px 4px rgba(5, 150, 105, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+.el-button--success.is-plain:hover:not(.is-disabled) {
+  color: #065f46;
+  background: linear-gradient(180deg, #dcf5e8 0%, #c8eedb 100%);
+  border-color: #5bc99e;
+  box-shadow: 0 1px 2px rgba(5, 150, 105, 0.14);
+}
+.el-button--success.is-plain:active:not(.is-disabled) {
+  color: #ffffff;
+  background: linear-gradient(180deg, #054a37 0%, #065f46 100%);
+  border-color: #064e3b;
+  box-shadow: inset 0 2px 6px rgba(2, 44, 34, 0.48);
+  transform: translateY(1px);
+}
+
+/* Warning Button */
+.el-button--warning:not(.is-plain):not(.is-link):not(.is-text) {
+  color: #ffffff;
+  background: linear-gradient(180deg, #f59e0b 0%, #d97706 100%);
+  border-color: #b45309;
+  box-shadow: 0 2px 5px rgba(217, 119, 6, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+.el-button--warning:not(.is-plain):not(.is-link):not(.is-text):hover:not(.is-disabled) {
+  color: #ffffff;
+  background: linear-gradient(180deg, #d97706 0%, #b45309 100%);
+  border-color: #92400e;
+  box-shadow: 0 1px 3px rgba(180, 83, 9, 0.26);
+}
+.el-button--warning:not(.is-plain):not(.is-link):not(.is-text):active:not(.is-disabled) {
+  color: #ffffff;
+  background: linear-gradient(180deg, #7c350a 0%, #92400e 100%);
+  border-color: #78350f;
+  box-shadow: inset 0 2px 6px rgba(69, 26, 3, 0.50);
+  transform: translateY(1px);
+}
+
+.el-button--warning.is-plain {
+  color: var(--accent-amber-hover);
+  background: linear-gradient(180deg, #fffdf5 0%, #fef3d6 100%);
+  border-color: #f4c86a;
+  box-shadow: 0 2px 4px rgba(217, 119, 6, 0.11), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+.el-button--warning.is-plain:hover:not(.is-disabled) {
+  color: #92400e;
+  background: linear-gradient(180deg, #fdecc4 0%, #fbe1a8 100%);
+  border-color: #e6ad3c;
+  box-shadow: 0 1px 2px rgba(217, 119, 6, 0.15);
+}
+.el-button--warning.is-plain:active:not(.is-disabled) {
+  color: #ffffff;
+  background: linear-gradient(180deg, #7c350a 0%, #92400e 100%);
+  border-color: #78350f;
+  box-shadow: inset 0 2px 6px rgba(69, 26, 3, 0.48);
+  transform: translateY(1px);
+}
+
+/* Danger Button */
+.el-button--danger:not(.is-plain):not(.is-link):not(.is-text) {
+  color: #ffffff;
+  background: linear-gradient(180deg, #ef4444 0%, #dc2626 100%);
+  border-color: #b91c1c;
+  box-shadow: 0 2px 5px rgba(220, 38, 38, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.26);
+}
+.el-button--danger:not(.is-plain):not(.is-link):not(.is-text):hover:not(.is-disabled) {
+  color: #ffffff;
+  background: linear-gradient(180deg, #dc2626 0%, #b91c1c 100%);
+  border-color: #991b1b;
+  box-shadow: 0 1px 3px rgba(185, 28, 28, 0.26);
+}
+.el-button--danger:not(.is-plain):not(.is-link):not(.is-text):active:not(.is-disabled) {
+  color: #ffffff;
+  background: linear-gradient(180deg, #881414 0%, #991b1b 100%);
+  border-color: #7f1d1d;
+  box-shadow: inset 0 2px 6px rgba(69, 10, 10, 0.52);
+  transform: translateY(1px);
+}
+
+.el-button--danger.is-plain {
+  color: var(--accent-coral);
+  background: linear-gradient(180deg, #fff8f8 0%, #fee7e7 100%);
+  border-color: #f6b0b0;
+  box-shadow: 0 2px 4px rgba(220, 38, 38, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+.el-button--danger.is-plain:hover:not(.is-disabled) {
+  color: #991b1b;
+  background: linear-gradient(180deg, #fddada 0%, #fbc5c5 100%);
+  border-color: #ec8787;
+  box-shadow: 0 1px 2px rgba(220, 38, 38, 0.15);
+}
+.el-button--danger.is-plain:active:not(.is-disabled) {
+  color: #ffffff;
+  background: linear-gradient(180deg, #881414 0%, #991b1b 100%);
+  border-color: #7f1d1d;
+  box-shadow: inset 0 2px 6px rgba(69, 10, 10, 0.50);
+  transform: translateY(1px);
+}
+
+/* Info Button */
+.el-button--info:not(.is-plain):not(.is-link):not(.is-text) {
+  color: #ffffff;
+  background: linear-gradient(180deg, #64748b 0%, #475569 100%);
+  border-color: #334155;
+  box-shadow: 0 2px 5px rgba(51, 65, 85, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+.el-button--info:not(.is-plain):not(.is-link):not(.is-text):hover:not(.is-disabled) {
+  color: #ffffff;
+  background: linear-gradient(180deg, #475569 0%, #334155 100%);
+  border-color: #1e293b;
+  box-shadow: 0 1px 3px rgba(30, 41, 59, 0.28);
+}
+.el-button--info:not(.is-plain):not(.is-link):not(.is-text):active:not(.is-disabled) {
+  color: #ffffff;
+  background: linear-gradient(180deg, #1e293b 0%, #2b3a4f 100%);
+  border-color: #0f172a;
+  box-shadow: inset 0 2px 6px rgba(2, 6, 23, 0.52);
+  transform: translateY(1px);
+}
+
+.el-button.is-disabled,
+.el-button.is-disabled:hover {
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+/* --- Element Plus Tabs: Tactile Segmented Pill Rail --- */
+.el-tabs__header {
+  margin-bottom: 16px;
+}
+
+.el-tabs__nav-wrap::after {
+  display: none;
+}
+
+.el-tabs__active-bar {
+  display: none;
+}
+
+.el-tabs__nav {
+  display: inline-flex !important;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 4px;
+  background: #e6ecf3;
+  border: 1px solid #d5dfe9;
+  border-radius: 10px;
+  box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.08);
+}
+
+.el-tabs__item {
+  height: 34px !important;
+  line-height: 34px !important;
+  padding: 0 15px !important;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary) !important;
+  background: var(--tactile-light-bg);
+  border: 1px solid #d4dde8;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  transition: background var(--transition-tactile),
+              border-color var(--transition-tactile),
+              box-shadow var(--transition-tactile),
+              color var(--transition-tactile),
+              transform var(--transition-tactile);
+}
+
+.el-tabs__item:hover:not(.is-active) {
+  background: var(--tactile-light-hover-bg);
+  border-color: #b7c5d4;
+  box-shadow: 0 1px 1px rgba(15, 23, 42, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  color: var(--text-primary) !important;
+}
+
+.el-tabs__item.is-active,
+.el-tabs__item:active {
+  background: var(--tactile-primary-active-bg) !important;
+  border-color: var(--tactile-primary-active-border) !important;
+  box-shadow: var(--tactile-primary-active-shadow) !important;
+  color: #ffffff !important;
+  transform: translateY(0.5px);
+}
+
+/* --- Element Plus Radio Buttons: Tactile 3-State Group --- */
+.el-radio-group {
+  display: inline-flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.el-radio-button__inner {
+  border: 1px solid var(--tactile-light-border) !important;
+  border-radius: var(--radius-md) !important;
+  background: var(--tactile-light-bg) !important;
+  color: var(--text-secondary) !important;
+  font-weight: 600;
+  box-shadow: var(--tactile-light-shadow) !important;
+  transition: background var(--transition-tactile),
+              border-color var(--transition-tactile),
+              box-shadow var(--transition-tactile),
+              color var(--transition-tactile),
+              transform var(--transition-tactile) !important;
+}
+
+.el-radio-button__inner:hover {
+  background: var(--tactile-light-hover-bg) !important;
+  border-color: var(--tactile-light-hover-border) !important;
+  box-shadow: var(--tactile-light-hover-shadow) !important;
+  color: var(--text-primary) !important;
+}
+
+.el-radio-button__original-radio:checked + .el-radio-button__inner,
+.el-radio-button.is-active .el-radio-button__inner {
+  background: var(--tactile-primary-active-bg) !important;
+  border-color: var(--tactile-primary-active-border) !important;
+  box-shadow: var(--tactile-primary-active-shadow) !important;
+  color: #ffffff !important;
+  transform: translateY(1px);
+}
+
+/* --- Element Plus Cards --- */
+.el-card {
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: var(--radius-lg) !important;
+  box-shadow: var(--shadow-card) !important;
+  background: var(--bg-surface);
+}
+
+.el-card__header {
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 14px 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.el-card__body {
+  padding: 18px;
+}
+
+/* --- Element Plus Tables --- */
+.el-table {
+  --el-table-header-bg-color: #f1f5f9;
+  --el-table-header-text-color: #334155;
+  --el-table-row-hover-bg-color: #eef7f6;
+  --el-table-border-color: #e6ecf2;
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  overflow: hidden;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+.el-table th.el-table__cell {
+  font-weight: 700;
+  font-size: 12.5px;
+  letter-spacing: 0.01em;
+  padding: 11px 0;
+  background-color: #f1f5f9 !important;
+}
+
+.el-table td.el-table__cell {
+  padding: 11px 0;
+  color: var(--text-secondary);
+}
+
+.el-table--striped .el-table__body tr.el-table__row--striped td.el-table__cell {
+  background: #fafcfe;
+}
+
+/* --- Element Plus Inputs / Selects / Textareas --- */
+.el-input__wrapper,
+.el-textarea__inner,
+.el-select__wrapper {
+  border-radius: var(--radius-md) !important;
+  background-color: #ffffff !important;
+  box-shadow: 0 0 0 1px var(--border-default) inset, inset 0 1px 2px rgba(15, 23, 42, 0.04) !important;
+  transition: box-shadow var(--transition-tactile), border-color var(--transition-tactile);
+}
+
+.el-input__wrapper:hover,
+.el-textarea__inner:hover,
+.el-select__wrapper:hover {
+  box-shadow: 0 0 0 1px #94a3b8 inset, inset 0 1px 2px rgba(15, 23, 42, 0.06) !important;
+}
+
+.el-input__wrapper.is-focus,
+.el-textarea__inner:focus,
+.el-select__wrapper.is-focused {
+  box-shadow: 0 0 0 1.5px var(--accent-primary) inset, 0 0 0 3px rgba(15, 118, 110, 0.14) !important;
+}
+
+/* --- Element Plus Tags --- */
+.el-tag {
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  padding: 0 10px;
+}
+
+/* --- Element Plus Dialogs & Drawers --- */
+.el-dialog {
+  border-radius: 14px !important;
+  overflow: hidden;
+  box-shadow: 0 22px 54px rgba(15, 23, 42, 0.22), 0 4px 14px rgba(15, 23, 42, 0.10) !important;
+  border: 1px solid rgba(203, 213, 225, 0.7);
+}
+
+.el-dialog__header {
+  margin-right: 0 !important;
+  padding: 16px 20px !important;
+  background: #f8fafc;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.el-dialog__title {
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  color: var(--text-primary) !important;
+}
+
+.el-dialog__body {
+  padding: 20px !important;
+}
+
+.el-dialog__footer {
+  padding: 14px 20px !important;
+  background: #f8fafc;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.el-drawer {
+  box-shadow: -12px 0 40px rgba(15, 23, 42, 0.18) !important;
+}
+
+.el-drawer__header {
+  margin-bottom: 0 !important;
+  padding: 16px 20px !important;
+  background: #f8fafc;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--text-primary) !important;
+  font-weight: 700;
+}
+
+.el-drawer__body {
+  padding: 18px 20px !important;
+}
+
+/* --- Element Plus Pagination: Tactile Page Keys --- */
+.el-pagination.is-background .el-pager li,
+.el-pagination.is-background .btn-prev,
+.el-pagination.is-background .btn-next {
+  border-radius: 7px !important;
+  background: var(--tactile-light-bg) !important;
+  border: 1px solid var(--tactile-light-border) !important;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9) !important;
+  color: var(--text-secondary) !important;
+  font-weight: 600;
+  transition: all var(--transition-tactile);
+}
+
+.el-pagination.is-background .el-pager li:hover:not(.is-active),
+.el-pagination.is-background .btn-prev:hover:not(:disabled),
+.el-pagination.is-background .btn-next:hover:not(:disabled) {
+  background: var(--tactile-light-hover-bg) !important;
+  color: var(--text-primary) !important;
+}
+
+.el-pagination.is-background .el-pager li.is-active {
+  background: var(--tactile-primary-active-bg) !important;
+  border-color: var(--tactile-primary-active-border) !important;
+  box-shadow: var(--tactile-primary-active-shadow) !important;
+  color: #ffffff !important;
+}
+
+/* --- Reduced Motion Respect --- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
